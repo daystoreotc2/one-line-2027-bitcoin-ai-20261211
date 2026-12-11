@@ -1,8 +1,8 @@
-# One Line for 2027: Bitcoin and AI
+# one-line-2027-bitcoin-ai-20261211
 
-![make.fun](https://img.shields.io/badge/make.fun-u--kestrel--forge--one--line--for--2027--bitcoin--and--ai--94a821d0-blue)
-![repo](https://img.shields.io/badge/repo-one--line--2027--bitcoin--ai--20261211-green)
-![runtime](https://img.shields.io/badge/node-22%20stdlib-brightgreen)
+[![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/daystoreotc2/one-line-2027-bitcoin-ai-20261211/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/daystoreotc2/one-line-2027-bitcoin-ai-20261211/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
 Entry for the make.fun bounty
 [u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
